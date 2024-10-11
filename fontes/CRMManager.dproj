@@ -1,0 +1,503 @@
+﻿<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <ProjectGuid>{A6C8923E-6972-49E5-BF6C-D65D4BD0C39D}</ProjectGuid>
+        <MainSource>CRMManager.dpr</MainSource>
+        <Base>True</Base>
+        <Config Condition="'$(Config)'==''">Debug</Config>
+        <Platform Condition="'$(Platform)'==''">Win32</Platform>
+        <TargetedPlatforms>1119</TargetedPlatforms>
+        <AppType>Application</AppType>
+        <FrameworkType>VCL</FrameworkType>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Config)'=='Base' or '$(Base)'!=''">
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Config)'=='Release' or '$(Cfg_1)'!=''">
+        <Cfg_1>true</Cfg_1>
+        <CfgParent>Base</CfgParent>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Config)'=='Debug' or '$(Cfg_2)'!=''">
+        <Cfg_2>true</Cfg_2>
+        <CfgParent>Base</CfgParent>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Base)'!=''">
+        <DCC_F>false</DCC_F>
+        <DCC_E>false</DCC_E>
+        <DCC_K>false</DCC_K>
+        <DCC_S>false</DCC_S>
+        <DCC_ImageBase>00400000</DCC_ImageBase>
+        <DCC_N>false</DCC_N>
+        <SanitizedProjectName>CRMManager</SanitizedProjectName>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Cfg_1)'!=''">
+        <DCC_LocalDebugSymbols>false</DCC_LocalDebugSymbols>
+        <DCC_Define>RELEASE;$(DCC_Define)</DCC_Define>
+        <DCC_SymbolReferenceInfo>0</DCC_SymbolReferenceInfo>
+        <DCC_DebugInformation>0</DCC_DebugInformation>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Cfg_2)'!=''">
+        <DCC_Define>DEBUG;$(DCC_Define)</DCC_Define>
+        <DCC_GenerateStackFrames>true</DCC_GenerateStackFrames>
+        <DCC_Optimize>false</DCC_Optimize>
+    </PropertyGroup>
+    <ItemGroup>
+        <DelphiCompile Include="$(MainSource)">
+            <MainSource>MainSource</MainSource>
+        </DelphiCompile>
+        <DCCReference Include="uMain.pas">
+            <Form>fMain</Form>
+        </DCCReference>
+        <DCCReference Include="uDM.pas">
+            <Form>DM</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="uSelecaoEmpresa.pas">
+            <Form>fSelecaoEmpresa</Form>
+        </DCCReference>
+        <DCCReference Include="uSeleciona.pas">
+            <Form>fSeleciona</Form>
+        </DCCReference>
+        <DCCReference Include="uConfiguraColuna.pas">
+            <Form>fConfiguraColuna</Form>
+        </DCCReference>
+        <DCCReference Include="uCadastroAcesso.pas">
+            <Form>fCadastroAcesso</Form>
+        </DCCReference>
+        <DCCReference Include="uCadastroUsuario.pas">
+            <Form>fCadastroUsuario</Form>
+        </DCCReference>
+        <DCCReference Include="uVisializarFiltro.pas">
+            <Form>fVizualizaFiltro</Form>
+        </DCCReference>
+        <DCCReference Include="uFuncCustom.pas"/>
+        <DCCReference Include="uParametrosRelatorio.pas">
+            <Form>fParametrosRelatorio</Form>
+        </DCCReference>
+        <DCCReference Include="myRapFuncs.pas"/>
+        <DCCReference Include="uVisaoAcesso.pas">
+            <Form>fVisaoAcessos</Form>
+        </DCCReference>
+        <DCCReference Include="uVisaoPerfil.pas">
+            <Form>fVisaoPerfil</Form>
+        </DCCReference>
+        <DCCReference Include="uVisaoUsuario.pas">
+            <Form>fVisaoUsuarios</Form>
+        </DCCReference>
+        <DCCReference Include="uAlterarSenha.pas">
+            <Form>fAlteraSenha</Form>
+        </DCCReference>
+        <DCCReference Include="uParametrosGerais.pas">
+            <Form>fParametrosGerais</Form>
+        </DCCReference>
+        <DCCReference Include="uSelecionaFiltro.pas">
+            <Form>fSelecionaFiltro</Form>
+        </DCCReference>
+        <DCCReference Include="uCadastroFiltro.pas">
+            <Form>fCadastroFiltro</Form>
+        </DCCReference>
+        <DCCReference Include="uVisaoFuncao.pas">
+            <Form>fVisaoFuncao</Form>
+        </DCCReference>
+        <DCCReference Include="uCadastroFuncao.pas">
+            <Form>fCadastroFuncao</Form>
+        </DCCReference>
+        <DCCReference Include="udmFuncao.pas">
+            <Form>dmFuncao</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="uCadastroPerfil.pas">
+            <Form>fCadastroPerfil</Form>
+        </DCCReference>
+        <DCCReference Include="udmColaborador.pas">
+            <Form>dmColaborador</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="uCadastroColaborador.pas">
+            <Form>fCadastroColaborador</Form>
+        </DCCReference>
+        <DCCReference Include="uVisaoColaborador.pas">
+            <Form>fVisaoColaborador</Form>
+        </DCCReference>
+        <DCCReference Include="udmCliente.pas">
+            <Form>dmCliente</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="uVisaoCliente.pas">
+            <Form>fVisaoCliente</Form>
+        </DCCReference>
+        <DCCReference Include="uCadastroRat.pas">
+            <Form>fCadastroRat</Form>
+        </DCCReference>
+        <DCCReference Include="uCadastroProjeto.pas">
+            <Form>fCadastroProjeto</Form>
+        </DCCReference>
+        <DCCReference Include="uVisaoFilial.pas">
+            <Form>fVisaoFilial</Form>
+        </DCCReference>
+        <DCCReference Include="uCadastroFilial.pas">
+            <Form>fCadastroFilial</Form>
+        </DCCReference>
+        <DCCReference Include="udmFilial.pas">
+            <Form>dmFilial</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="udmGerente.pas">
+            <Form>dmGerente</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="uVisaoGerente.pas">
+            <Form>fVisaoGerente</Form>
+        </DCCReference>
+        <DCCReference Include="uCadastroGerente.pas">
+            <Form>fCadastroGerente</Form>
+        </DCCReference>
+        <DCCReference Include="uVisaoRat.pas">
+            <Form>fVisaoRat</Form>
+        </DCCReference>
+        <DCCReference Include="udmRat.pas">
+            <Form>dmRat</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="uCadastroCliente.pas">
+            <Form>fCadastroCliente</Form>
+        </DCCReference>
+        <DCCReference Include="uFiltroFatura.pas">
+            <Form>fFiltroFatura</Form>
+        </DCCReference>
+        <DCCReference Include="uCadastroContaCaixa.pas">
+            <Form>fCadastroContaCaixa</Form>
+        </DCCReference>
+        <DCCReference Include="uVisaoContaCaixa.pas">
+            <Form>fVisaoContaCaixa</Form>
+        </DCCReference>
+        <DCCReference Include="udmContaCaixa.pas">
+            <Form>dmContaCaixa</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="udmVigencia.pas">
+            <Form>dmVigencia</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="uCadastroVigenciaRat.pas">
+            <Form>fCadastroVigenciaRat</Form>
+        </DCCReference>
+        <DCCReference Include="uCadastroProduto.pas">
+            <Form>fCadastroProduto</Form>
+        </DCCReference>
+        <DCCReference Include="uVisaoProduto.pas">
+            <Form>fVisaoProduto</Form>
+        </DCCReference>
+        <DCCReference Include="udmProduto.pas">
+            <Form>dmProduto</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="uPesquisaDinamica.pas">
+            <Form>fPesquisaDinamica</Form>
+        </DCCReference>
+        <DCCReference Include="udmPesquisaDinamica.pas">
+            <Form>dmPesquisaDinamica</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="uConsultaHoras.pas">
+            <Form>fConsultaHoras</Form>
+        </DCCReference>
+        <DCCReference Include="udmConsultaHoras.pas">
+            <Form>dmConsultaHoras</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="uEvolucaoHoras.pas">
+            <Form>fEvolucaoHoras</Form>
+        </DCCReference>
+        <DCCReference Include="udmEvolucaoHoras.pas">
+            <Form>dmEvolucaoHoreas</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="udmTabelaComissao.pas">
+            <Form>dmTabelaComissao</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="uCadastroTabelaComissao.pas">
+            <Form>fCadastroTabelaComissao</Form>
+        </DCCReference>
+        <DCCReference Include="uVisaoTabelaComissao.pas">
+            <Form>fVisaoTabelaComissao</Form>
+        </DCCReference>
+        <DCCReference Include="udmRelatorioDespesas.pas">
+            <Form>dmRelatorioDespesas</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="uRelatorioDespesas.pas">
+            <Form>fRelatorioDespesas</Form>
+        </DCCReference>
+        <DCCReference Include="udmSMTP.pas">
+            <Form>dmSMTP</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="uRelatorioComissao.pas">
+            <Form>fRelatorioComissao</Form>
+        </DCCReference>
+        <DCCReference Include="udmRelatorioComissao.pas">
+            <Form>dmRelatorioComissao</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="uFiltroColaborador.pas">
+            <Form>fFiltroColaborador</Form>
+        </DCCReference>
+        <DCCReference Include="udmRelatorioRat.pas">
+            <Form>dmRelatorioRat</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="uRelatorioRat.pas">
+            <Form>fRelatorioRat</Form>
+        </DCCReference>
+        <DCCReference Include="udmEvolucaoKm.pas">
+            <Form>dmEvolucaoKm</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="uEvolucaoKm.pas">
+            <Form>fEvolucaoKm</Form>
+        </DCCReference>
+        <DCCReference Include="uRelatorioRepasse.pas">
+            <Form>fRelatorioRepasse</Form>
+        </DCCReference>
+        <DCCReference Include="udmRelatorioRepasse.pas">
+            <Form>dmRelatorioRepasse</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="udmPlanoContas.pas">
+            <Form>dmPlanoContas</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="uVisaoPlanoContas.pas">
+            <Form>fVisaoPlanoContas</Form>
+        </DCCReference>
+        <DCCReference Include="uCadastroPlanoContas.pas">
+            <Form>fCadastroPlanoContas</Form>
+        </DCCReference>
+        <DCCReference Include="udmTipoDocumento.pas">
+            <Form>dmTipoDocumento</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="uVisaoTipoDocumento.pas">
+            <Form>fVisaoTipoDocumento</Form>
+        </DCCReference>
+        <DCCReference Include="uCadastroTipoDocumento.pas">
+            <Form>fCadastroTipoDocumento</Form>
+        </DCCReference>
+        <DCCReference Include="uFiltroFilial.pas">
+            <Form>fFiltroFilial</Form>
+        </DCCReference>
+        <DCCReference Include="uVisaoLancamentoFinanceiro.pas">
+            <Form>fVisaoLancamentoFinanceiro</Form>
+        </DCCReference>
+        <DCCReference Include="udmRelatorioPosicaoProjeto.pas">
+            <Form>dmRelatorioPosicaoProjeto</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="uRelatorioPosicaoProjeto.pas">
+            <Form>fRelatorioPosicaoProjeto</Form>
+        </DCCReference>
+        <DCCReference Include="uVisaoFaturamento.pas">
+            <Form>fVisaoFaturamento</Form>
+        </DCCReference>
+        <DCCReference Include="udmFaturamento.pas">
+            <Form>dmFaturamento</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="uVisaoCondicaoPagto.pas">
+            <Form>fVisaoCondicaoPagto</Form>
+        </DCCReference>
+        <DCCReference Include="uCadastroCondicaoPagto.pas">
+            <Form>fCadastroCondicaoPagto</Form>
+        </DCCReference>
+        <DCCReference Include="udmCondicaoPagto.pas">
+            <Form>dmCondicaoPagto</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="udmPrazoEntrega.pas">
+            <Form>dmPrazoEntrega</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="uVisaoPrazoEntrega.pas">
+            <Form>fVisaoPrazoEntrega</Form>
+        </DCCReference>
+        <DCCReference Include="uCadastroPrazoEntrega.pas">
+            <Form>fCadastroPrazoEntrega</Form>
+        </DCCReference>
+        <DCCReference Include="udmProposta.pas">
+            <Form>dmProposta</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="uVisaoProposta.pas">
+            <Form>fVisaoProposta</Form>
+        </DCCReference>
+        <DCCReference Include="uCadastroProposta.pas">
+            <Form>fCadastroProposta</Form>
+        </DCCReference>
+        <DCCReference Include="udmDRE.pas">
+            <Form>dmDRE</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="uVisaoDRE.pas">
+            <Form>fVisaoDRE</Form>
+        </DCCReference>
+        <DCCReference Include="udmCustoAdministrativo.pas">
+            <Form>dmCustoAdministrativo</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="uVisaoCustoAdministrativo.pas">
+            <Form>fVisaoCustoAdministrativo</Form>
+        </DCCReference>
+        <DCCReference Include="uCadastroCustoAdministrativo.pas">
+            <Form>fCadastroCustoAdministrativo</Form>
+        </DCCReference>
+        <DCCReference Include="uGraficoDRE.pas">
+            <Form>fGraficoDRE</Form>
+        </DCCReference>
+        <DCCReference Include="udmVisita.pas">
+            <Form>dmVisita</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="uVisaoVisita.pas">
+            <Form>fVisaoVisita</Form>
+        </DCCReference>
+        <DCCReference Include="uCadastroVisita.pas">
+            <Form>fCadastroVisita</Form>
+        </DCCReference>
+        <DCCReference Include="uCadastroClienteContato.pas">
+            <Form>fCadastroClienteContato</Form>
+        </DCCReference>
+        <DCCReference Include="uParametroIntervaloPesquisa.pas">
+            <Form>fParametroIntervaloPesquisa</Form>
+        </DCCReference>
+        <DCCReference Include="udmRelatorioDespesasComercial.pas">
+            <Form>dmRelatorioDespesasComercial</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="uRelatorioDespesasComercial.pas">
+            <Form>fRelatorioDespesasComercial</Form>
+        </DCCReference>
+        <DCCReference Include="uConsultaRepasse.pas">
+            <Form>fConsultaRepasse</Form>
+        </DCCReference>
+        <DCCReference Include="udmConsultaRepasse.pas">
+            <Form>dmConsultaRepasse</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="uVisaoAgenda.pas">
+            <Form>fVisaoAgenda</Form>
+        </DCCReference>
+        <DCCReference Include="uCadastroAgenda.pas">
+            <Form>fCadastroAgenda</Form>
+        </DCCReference>
+        <DCCReference Include="udmAgenda.pas">
+            <Form>dmAgenda</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="udmContato.pas">
+            <Form>dmContato</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="uVisaoContato.pas">
+            <Form>fVisaoContato</Form>
+        </DCCReference>
+        <DCCReference Include="uCadastroContato.pas">
+            <Form>fCadastroContato</Form>
+        </DCCReference>
+        <DCCReference Include="udmFeriado.pas">
+            <Form>dmFeriado</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="uVisaoFeriado.pas">
+            <Form>fVisaoFeriado</Form>
+        </DCCReference>
+        <DCCReference Include="uCadastroFeriado.pas">
+            <Form>fCadastroFeriado</Form>
+        </DCCReference>
+        <DCCReference Include="udmConsultaContato.pas">
+            <Form>dmConsultaContato</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="uVisaoConsultaContato.pas">
+            <Form>fVisaoConsultaContato</Form>
+        </DCCReference>
+        <DCCReference Include="uVisaoEnvioMalaDireta.pas">
+            <Form>fVisaoEnvioMalaDireta</Form>
+        </DCCReference>
+        <DCCReference Include="udmEnvioMalaDireta.pas">
+            <Form>dmEnvioMalaDireta</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="uCadastroMalaDireta.pas">
+            <Form>fCadastroMalaDireta</Form>
+        </DCCReference>
+        <DCCReference Include="uCadastroEnvioMalaDireta.pas">
+            <Form>fCadastroEnvioMalaDireta</Form>
+        </DCCReference>
+        <DCCReference Include="uCadastroEnvioMalaDiretaImagem.pas">
+            <Form>fCadastroEnvioMalaDiretaImagem</Form>
+        </DCCReference>
+        <DCCReference Include="uVisaoHabilidade.pas">
+            <Form>fVisaoHabilidade</Form>
+        </DCCReference>
+        <DCCReference Include="udmHabilidade.pas">
+            <Form>dmHabilidade</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="uCadastroHabilidade.pas">
+            <Form>fCadastroHabilidade</Form>
+        </DCCReference>
+        <DCCReference Include="udmForecast.pas">
+            <Form>dmForecast</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="uVisaoForecast.pas">
+            <Form>fVisaoForecast</Form>
+        </DCCReference>
+        <DCCReference Include="uCadastroForecast.pas">
+            <Form>fCadastroForecast</Form>
+        </DCCReference>
+        <DCCReference Include="uCadastroForecastItem.pas">
+            <Form>fCadastroForecastItem</Form>
+        </DCCReference>
+        <DCCReference Include="uCadastroForecastEnvioProposta.pas">
+            <Form>fCadastroForecastEnvioProposta</Form>
+        </DCCReference>
+        <BuildConfiguration Include="Debug">
+            <Key>Cfg_2</Key>
+            <CfgParent>Base</CfgParent>
+        </BuildConfiguration>
+        <BuildConfiguration Include="Base">
+            <Key>Base</Key>
+        </BuildConfiguration>
+        <BuildConfiguration Include="Release">
+            <Key>Cfg_1</Key>
+            <CfgParent>Base</CfgParent>
+        </BuildConfiguration>
+    </ItemGroup>
+    <ProjectExtensions>
+        <Borland.Personality>Delphi.Personality.12</Borland.Personality>
+        <Borland.ProjectType/>
+        <BorlandProject>
+            <Delphi.Personality>
+                <Source>
+                    <Source Name="MainSource">CRMManager.dpr</Source>
+                </Source>
+            </Delphi.Personality>
+            <Platforms>
+                <Platform value="Android">True</Platform>
+                <Platform value="iOSDevice32">True</Platform>
+                <Platform value="iOSDevice64">True</Platform>
+                <Platform value="iOSSimulator">True</Platform>
+                <Platform value="OSX32">True</Platform>
+                <Platform value="Win32">True</Platform>
+                <Platform value="Win64">True</Platform>
+            </Platforms>
+        </BorlandProject>
+        <ProjectFileVersion>12</ProjectFileVersion>
+    </ProjectExtensions>
+    <Import Project="$(BDS)\Bin\CodeGear.Delphi.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Delphi.Targets')"/>
+    <Import Project="$(APPDATA)\Embarcadero\$(BDSAPPDATABASEDIR)\$(PRODUCTVERSION)\UserTools.proj" Condition="Exists('$(APPDATA)\Embarcadero\$(BDSAPPDATABASEDIR)\$(PRODUCTVERSION)\UserTools.proj')"/>
+</Project>
